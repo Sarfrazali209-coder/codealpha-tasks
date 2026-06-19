@@ -1,0 +1,8 @@
+Portfolio Summary
+------------------------------
+MSFT: 4 shares = $1320
+GOOGL: 5 shares = $700
+TSLA: 6 shares = $1500
+AAPL: 5 shares = $900
+
+Total Investment Value = $4420
